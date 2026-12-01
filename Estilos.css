@@ -1,0 +1,106 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #ffffff; /* Fondo completamente blanco para la página */
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 600px; /* Controla el ancho máximo de la interfaz */
+}
+
+.tarjeta {
+    background: #ffffff;
+    width: 100%; /* Ocupa todo el espacio del contenedor */
+    max-width: 550px; /* Hace el formulario notablemente más ancho y grande */
+    padding: 40px; /* Más espacio interno para que se vea expandido y premium */
+    border-radius: 12px;
+    border: 1px solid #e2e8f0; /* Un borde sutil gris para dar estructura sobre el fondo blanco */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Sombra muy suave y limpia */
+    box-sizing: border-box;
+}
+
+h2 { 
+    color: #4f46e5; 
+    text-align: center;
+    margin-top: 0;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 18px;
+    font-weight: 600;
+    font-size: 15px;
+    color: #334155;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 14px; /* Campos más altos y cómodos para escribir */
+    margin-top: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background-color: #f8fafc; /* Fondo gris claro sutil dentro de los inputs para contrastar */
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    background-color: #ffffff;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 28px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background 0.2s ease;
+}
+
+button:hover { 
+    background: #3730a3; 
+}
+
+h3 { 
+    margin-top: 20px; 
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Botones superiores de navegación */
+.btn-menu {
+    width: auto !important;
+    display: inline-block !important;
+    margin: 0 5px;
+    padding: 10px 25px !important;
+    background: #f1f5f9 !important;
+    color: #334155 !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 20px !important;
+}
+
+.btn-menu:hover {
+    background: #e2e8f0 !important;
+}
