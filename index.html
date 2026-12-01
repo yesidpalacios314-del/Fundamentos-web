@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro e Inicio de Sesión</title>
+    <!-- Enlace exacto al archivo de estilos con la E mayúscula -->
+    <link rel="stylesheet" href="./Estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <!-- Pestañas de navegación para alternar entre formularios -->
+        <div class="menu-alternar" style="width: 100%; text-align: center; margin-bottom: 10px;">
+            <button type="button" class="btn-menu" onclick="mostrarSeccion('registro')">Ir a Registro</button>
+            <button type="button" class="btn-menu" onclick="mostrarSeccion('login')">Ir a Iniciar Sesión</button>
+        </div>
+
+        <!-- FORMULARIO DE REGISTRO (Visible por defecto) -->
+        <div class="tarjeta" id="seccionRegistro">
+            <h2>REGISTRO DE CLIENTES</h2>
+            <form id="formRegistro">
+                <label>Nombre Completo</label>
+                <input type="text" id="regNombre" placeholder="Ej. Juan Pérez">
+
+                <label>Tipo de Documento</label>
+                <select id="regTipoDoc">
+                    <option value="CC">Cédula de Ciudadanía</option>
+                    <option value="TI">Tarjeta de Identidad</option>
+                    <option value="CE">Cédula de Extranjería</option>
+                </select>
+
+                <label>Número de Documento</label>
+                <input type="text" id="regDocumento" placeholder="Ingresa el número">
+
+                <label>Correo Electrónico</label>
+                <input type="email" id="regCorreo" placeholder="correo@ejemplo.com">
+
+                <label>Número de Teléfono</label>
+                <input type="tel" id="regTelefono" placeholder="Ej. 3001234567">
+
+                <label>Nombre de Usuario</label>
+                <input type="text" id="regUsuario" placeholder="Crea un usuario">
+
+                <label>Contraseña</label>
+                <input type="password" id="regClave" placeholder="Crea una contraseña">
+
+                <button type="button" onclick="registrarCliente()">REGISTRARME</button>
+            </form>
+            <h3 id="mensajeRegistro"></h3>
+        </div>
+
+        <!-- FORMULARIO DE INICIO DE SESIÓN (Oculto al inicio) -->
+        <div class="tarjeta" id="seccionLogin" style="display: none;">
+            <h2>INICIAR SESIÓN</h2>
+            <form id="formLogin">
+                <label>Usuario</label>
+                <input type="text" id="loginUsuario" placeholder="Ingresa tu usuario">
+
+                <label>Contraseña</label>
+                <input type="password" id="loginClave" placeholder="Ingresa tu contraseña">
+
+                <button type="button" onclick="iniciarSesion()">INGRESAR</button>
+            </form>
+            <h3 id="mensajeLogin"></h3>
+        </div>
+    </div>
+
+    <!-- Enlace exacto al archivo JavaScript -->
+    <script src="./script.js"></script>
+</body>
+</html>
